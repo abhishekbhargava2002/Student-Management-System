@@ -65,8 +65,8 @@ app.post("/test", (req, res) => {
 //Router's
 app.use("/", home);
 app.use("/student", studentRegistration);
-app.use("/student", studentCourseRouter);
-app.use("/student", studentAttendance);
+app.use("/studentcourse", studentCourseRouter);
+app.use("/studentattendance", studentAttendance);
 app.use("/teacher", teacher);
 app.use("/teacher", teacherCourse);
 app.use("/teacher", teacherAttendance);
@@ -79,14 +79,14 @@ app.use("/teacher", teacherRecordGradeRouter);
 app.use("/student", studentGradeRouter);
 app.use("/admin", adminGradeRouter);
 app.use("/admin", adminFeeRouter);
-app.use("/student", studentPaymentRouter);
+app.use("/studentpayment", studentPaymentRouter);
 app.use("/teacher", teacherPaymentRouter);
 app.use("/admin", adminEventRouter);
-app.use("/student", studentEventRouter);
+app.use("/studentevent", studentEventRouter);
 app.use("/teacher", teacherEventRouter);
-app.use("/student", studentEventRegisterRouterr);
+app.use("/studenteventregister", studentEventRegisterRouterr);
 app.use("/admin", adminviewallPartificationRouter);
-app.use("/student", studentSendMessageRouter);
+app.use("/studentmessage", studentSendMessageRouter);
 app.use("/admin", adminReviseMessageRotuer);
 app.use("/teacher", teacherReviseMessageRouter);
 
