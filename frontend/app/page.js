@@ -1,6 +1,7 @@
 "use client";
 
 import { useAppSelector } from "../store/hooks";
+import URL from "../components/URL";
 
 export default function HomePage() {
   const title = useAppSelector((state) => state.app.title);
@@ -9,6 +10,7 @@ export default function HomePage() {
     <main>
       <h1>{title}</h1>
       <p>Frontend is running.</p>
+      <URL />
     </main>
   );
 }

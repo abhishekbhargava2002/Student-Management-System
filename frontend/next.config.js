@@ -1,9 +1,11 @@
 /** @type {import('next').NextConfig} */
+
 const nextConfig = {
-  agentRules: false,
-  experimental: {
-    agentUpgrade: false,
+  async rewrites() {
+    return [
+      { source: '/api/:path*', destination: `${process.env.BACKEND_URL}/:path*` },
+    ];
   },
 };
 
-module.exports = nextConfig;
+module.exports = nextConfig; // use "export default" if your file uses ES modules
